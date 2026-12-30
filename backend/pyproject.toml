@@ -1,0 +1,62 @@
+[project]
+name = "synapse-backend"
+version = "0.1.0"
+description = "Document search and cited answers"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.170.6",
+    "httpx>=0.29.0",
+    "numpy>=2.6.0",
+    "onnxruntime>=1.32.0",
+    "pillow>=13.0.0",
+    "pydantic-settings>=2.16.4",
+    "pypdfium2>=5.16.1",
+    "python-multipart>=0.0.37",
+    "sqlalchemy>=2.1.10",
+    "tokenizers>=1.0.1",
+    "uvicorn>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "reportlab>=5.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+extend-exclude = [".scratch"]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RUF", "PT"]
+ignore = [
+    "RUF001", # typographic quotes and dashes are test data here
+    "RUF002",
+    "RUF003",
+]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Query", "fastapi.File", "fastapi.Form"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+packages = ["app", "evaluation", "scripts", "tests"]
+
+[[tool.mypy.overrides]]
+module = ["pypdfium2.*", "onnxruntime.*", "reportlab.*"]
+ignore_missing_imports = true
+follow_untyped_imports = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not model'"
+markers = [
+    "model: needs the downloaded embedding model",
+]

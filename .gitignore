@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Downloaded model, and the documents people add
+backend/models/
+backend/data/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local settings
+.env
+
+# Working files
+.scratch/
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+
+# Left by a failed walkthrough
+walkthrough-failure.png
