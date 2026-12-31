@@ -1,0 +1,38 @@
+title: TG-250 Data Sheet
+author: Product Documentation
+date: 2025-11-20
+format: txt
+
+TG-250 PRESSURE GAUGE
+
+The TG-250 measures water level with a pressure sensor that lies on the harbour floor. It suits places where nothing can be mounted above the water, such as fishing harbours with cranes.
+
+MEASURING RANGE
+
+The sensor works at depths of up to 40 metres. The accuracy is 0.05 percent of the full range, which is 20 millimetres. The TG-400 is more accurate; choose the TG-250 for depth and for hidden mounting.
+
+Water density changes with salt and temperature. The gauge measures the temperature and corrects for it. The salt content has to be entered by hand, and a wrong value of 5 grams per litre causes an error of about 0.4 percent of the depth.
+
+AIR PRESSURE
+
+The sensor measures water and air pressure together. A thin tube in the cable lets the sensor feel the air pressure at the surface, so that it can be taken away from the result. Keep the end of the tube dry. A blocked tube shows up as a level that follows the weather.
+
+MATERIAL
+
+The housing is titanium. The cable is covered in polyurethane and is available in lengths of 10, 25, 50 and 100 metres. The cable cannot be repaired or made longer on site.
+
+POWER AND SIGNAL
+
+Supply voltage: 9 to 30 volts direct current.
+Power used: 0.3 watts while measuring.
+Output: 4 to 20 milliamperes, or RS-485.
+Temperature range: -2 to 45 degrees in water.
+Weight: 1.1 kilograms without cable.
+
+CARE
+
+Marine growth on the opening slows the sensor down. A diver or a retrieval line is needed to clean it once a year. In warm water, twice a year is better. Calibration is due every three years at the factory.
+
+ORDERING
+
+The order number is TG-250 followed by the cable length, for example TG-250-50. The delivery time is five weeks. Replacement anchors have the part number AN-15.

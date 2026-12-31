@@ -1,0 +1,44 @@
+title: Information Security Policy
+author: IT Operations
+date: 2026-03-03
+format: pdf
+
+# Scope
+This policy applies to everyone who uses company systems, including contractors and interns. IT Operations owns it and reviews it every March.
+
+# Accounts and passwords
+
+## Passwords
+Passwords have at least 14 characters. Use the company password manager and never reuse a password. Passwords are not changed on a schedule. They are changed when there is reason to believe that somebody else knows them.
+
+## Second factor
+Signing in from outside the office always needs a second factor. Use the authenticator app or a hardware key. Codes by text message were switched off in January 2026 because they can be intercepted.
+
+## Leaving the company
+Accounts are closed at 18:00 on the last working day. Laptops, keys and cards are returned to the service desk on the same day. The mailbox is kept for 90 days and then deleted.
+
+# Classifying information
+There are three classes.
+
+- Public: anything on the website or in a published data sheet.
+- Internal: everything that is not marked. It may be shared with colleagues but not outside the company.
+- Confidential: customer data, salaries, unpublished designs and contracts. It is shared only with named people.
+
+Confidential files are encrypted when they leave the company network. They must not be stored on private devices or on USB sticks.
+
+# Devices
+
+## Laptops
+Disk encryption is switched on for every laptop before it is handed out. The screen locks after five minutes. Security updates are installed within seven days, and critical ones within 48 hours.
+
+## Private phones
+You may read company mail on a private phone if it has a screen lock and the management profile installed. The profile lets IT delete company data from the phone. It cannot see private photos, messages or locations.
+
+## Lost or stolen devices
+Report a lost or stolen device to the service desk within one hour, at any time of day, on extension 4400. IT then locks the device and deletes its data remotely. Tell the police about a theft within 24 hours, because the insurer asks for the report number.
+
+# Using outside services
+Do not enter confidential information into online translators, file converters or AI assistants that IT has not approved. The list of approved services is on the intranet. Asking for a new one takes about two weeks, because the contract and the location of the data are checked.
+
+# Backups
+File servers are backed up every night. Backups are kept for 35 days on site and for twelve months in a second location 60 kilometres away. A test restore is carried out every quarter.

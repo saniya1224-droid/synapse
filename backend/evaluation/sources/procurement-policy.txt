@@ -1,0 +1,35 @@
+title: Procurement Policy
+author: Finance
+date: 2025-10-06
+format: pdf
+
+# Principles
+Buy what is needed, at a fair price, from suppliers who treat people and the environment well. Whoever asks for a purchase does not approve it.
+
+# Approval limits
+Purchases are approved by value, before tax.
+
+| Value | Approved by |
+| up to 500 euros | team lead |
+| 500 to 10,000 euros | department head |
+| 10,000 to 50,000 euros | finance lead |
+| above 50,000 euros | managing director and one board member |
+
+Splitting an order to stay below a limit is treated as misconduct.
+
+# Quotes
+One quote is enough up to 2,000 euros. From 2,000 to 25,000 euros, three written quotes are needed. Above 25,000 euros the purchase is put out to tender, and offers stay sealed until the closing date.
+
+A purchase without competing quotes is possible when only one supplier can deliver. The reason is written down and approved by the finance lead.
+
+# Choosing a supplier
+Price counts for 50 percent, quality and delivery for 30 percent, and environmental and social standards for 20 percent. New suppliers sign the supplier code before the first order. Suppliers of parts that are built into gauges are visited every two years.
+
+# Orders and invoices
+Every order above 500 euros needs a purchase order number. Invoices without a number are sent back. Invoices are paid 30 days after they arrive, or within 10 days if the supplier gives a discount of at least 2 percent.
+
+# Conflicts of interest
+Tell the finance lead if you, a relative or a close friend has an interest in a supplier. You then take no part in the decision.
+
+# Contracts
+Contracts are signed by two people who are listed in the signature register. Contracts longer than three years need the agreement of the managing director. The legal adviser checks every contract above 25,000 euros. Finance keeps the signed copy for ten years after the contract ends.

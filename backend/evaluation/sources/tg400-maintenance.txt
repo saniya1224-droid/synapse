@@ -1,0 +1,43 @@
+title: TG-400 Maintenance and Fault Codes
+author: Product Documentation
+date: 2026-04-02
+format: pdf
+
+# Regular maintenance
+
+## Every six months
+Clean the radar window with fresh water and a soft cloth. Never use solvent or a pressure washer, because both damage the coating. Check that no spider webs or bird nests hang below the sensor.
+
+## Every two years
+Send the sensor to the factory for calibration, or have it done on site by a certified technician. Calibration compares ten distances between 1 and 18 metres with a laser reference. The gauge passes if every difference is below 3 millimetres.
+
+Replace the drying cartridge inside the housing during calibration, or earlier if the indicator behind the small window has turned from blue to pink.
+
+# Updating the firmware
+Update the firmware with the service app over Bluetooth. Stay within 5 metres of the gauge. An update takes eight minutes, and the gauge does not measure during this time. If the update is interrupted, the gauge starts again with the old version and nothing is lost.
+
+Version 3.2 corrected an error in the daylight saving setting. Gauges with version 3.1 or older store the hour of the change twice every autumn.
+
+# Fault codes
+The service app shows a code when the lamp is red.
+
+## E-101
+The supply voltage is below 11 volts. Check the battery, the fuse and the length of the supply cable.
+
+## E-204
+No echo was received for ten minutes. Look for an obstacle in the beam, check that the sensor points straight down and clean the radar window.
+
+## E-207
+The echo is present but changes too quickly. The usual causes are strong waves, or a boat moored below the gauge. Raise the averaging time in the service app from 60 to 180 seconds.
+
+## E-310
+The internal memory is full. The gauge keeps measuring and overwrites the oldest values. Download the data and clear the memory. At one value a minute the memory lasts 14 months.
+
+## E-415
+The temperature inside the housing is above 70 degrees. Fit the sun shield, part number SH-40.
+
+## E-502
+The clock battery is empty. The time is lost when the power fails. Order the battery set BT-12 and replace it on site; this takes ten minutes.
+
+# Spare parts
+Spare parts for the TG-400 are available for ten years after the last gauge was sold. Part numbers are SH-40 for the sun shield, BT-12 for the clock battery set, DC-07 for the drying cartridge and BR-22 for the mounting bracket.

@@ -1,0 +1,627 @@
+[
+  {
+    "id": "R01",
+    "kind": "direct",
+    "question": "How many days of annual leave does a full-time employee have?",
+    "evidence": [
+      {
+        "document": "employee-handbook",
+        "quote": "Every full-time employee has 27 days of paid annual leave a year"
+      }
+    ],
+    "expects": [
+      "27"
+    ]
+  },
+  {
+    "id": "R02",
+    "kind": "direct",
+    "question": "What is the yearly training budget per employee?",
+    "evidence": [
+      {
+        "document": "employee-handbook",
+        "quote": "Each employee has 1,200 euros a year for courses, books and conferences"
+      }
+    ],
+    "expects": [
+      "1,200"
+    ]
+  },
+  {
+    "id": "R03",
+    "kind": "direct",
+    "question": "How long must a password be?",
+    "evidence": [
+      {
+        "document": "information-security-policy",
+        "quote": "Passwords have at least 14 characters"
+      }
+    ],
+    "expects": [
+      "14"
+    ]
+  },
+  {
+    "id": "R04",
+    "kind": "direct",
+    "question": "How long are backups kept on site?",
+    "evidence": [
+      {
+        "document": "information-security-policy",
+        "quote": "Backups are kept for 35 days on site"
+      }
+    ],
+    "expects": [
+      "35"
+    ]
+  },
+  {
+    "id": "R05",
+    "kind": "direct",
+    "question": "How quickly must work start on a severity 1 incident?",
+    "evidence": [
+      {
+        "document": "incident-runbook",
+        "quote": "Start work within 15 minutes, day or night"
+      }
+    ],
+    "expects": [
+      "15"
+    ]
+  },
+  {
+    "id": "R06",
+    "kind": "direct",
+    "question": "What voltage does the TG-400 need?",
+    "evidence": [
+      {
+        "document": "tg400-installation",
+        "quote": "The TG-400 runs on 12 to 28 volts direct current"
+      }
+    ],
+    "expects": [
+      "12",
+      "28"
+    ]
+  },
+  {
+    "id": "R07",
+    "kind": "direct",
+    "question": "What is the maximum depth for the TG-250?",
+    "evidence": [
+      {
+        "document": "tg250-datasheet",
+        "quote": "The sensor works at depths of up to 40 metres"
+      }
+    ],
+    "expects": [
+      "40"
+    ]
+  },
+  {
+    "id": "R08",
+    "kind": "direct",
+    "question": "How many requests a minute may an API key send?",
+    "evidence": [
+      {
+        "document": "harbourlink-api",
+        "quote": "Each key may send 120 requests a minute"
+      }
+    ],
+    "expects": [
+      "120"
+    ]
+  },
+  {
+    "id": "R09",
+    "kind": "direct",
+    "question": "How long is the warranty on tide gauges?",
+    "evidence": [
+      {
+        "document": "warranty-returns",
+        "quote": "The warranty for tide gauges is three years from the date of delivery"
+      }
+    ],
+    "expects": [
+      "three"
+    ]
+  },
+  {
+    "id": "R10",
+    "kind": "direct",
+    "question": "When is firmware released?",
+    "evidence": [
+      {
+        "document": "release-process",
+        "quote": "Firmware is released four times a year"
+      }
+    ],
+    "expects": [
+      "four"
+    ]
+  },
+  {
+    "id": "R11",
+    "kind": "code",
+    "question": "What should I do about fault code E-207?",
+    "evidence": [
+      {
+        "document": "tg400-maintenance",
+        "quote": "Raise the averaging time in the service app from 60 to 180 seconds"
+      }
+    ],
+    "expects": [
+      "180"
+    ]
+  },
+  {
+    "id": "R12",
+    "kind": "code",
+    "question": "What is E-502?",
+    "evidence": [
+      {
+        "document": "tg400-maintenance",
+        "quote": "The clock battery is empty"
+      }
+    ],
+    "expects": [
+      "battery"
+    ]
+  },
+  {
+    "id": "R13",
+    "kind": "code",
+    "question": "Which part number is the sun shield?",
+    "evidence": [
+      {
+        "document": "tg400-maintenance",
+        "quote": "Fit the sun shield, part number SH-40"
+      }
+    ],
+    "expects": [
+      "SH-40"
+    ]
+  },
+  {
+    "id": "R14",
+    "kind": "code",
+    "question": "What is X-Harbour-Signature for?",
+    "evidence": [
+      {
+        "document": "harbourlink-api",
+        "quote": "The header X-Harbour-Signature holds an HMAC-SHA256 of the body"
+      }
+    ],
+    "expects": [
+      "HMAC"
+    ]
+  },
+  {
+    "id": "R15",
+    "kind": "code",
+    "question": "When will version 1 of the API be switched off?",
+    "evidence": [
+      {
+        "document": "harbourlink-api",
+        "quote": "Version 1 will be switched off on 31 March 2027"
+      }
+    ],
+    "expects": [
+      "31 March 2027"
+    ]
+  },
+  {
+    "id": "R16",
+    "kind": "code",
+    "question": "How is an order number for a TG-250 with a 50 metre cable written?",
+    "evidence": [
+      {
+        "document": "tg250-datasheet",
+        "quote": "The order number is TG-250 followed by the cable length"
+      }
+    ],
+    "expects": [
+      "TG-250-50"
+    ]
+  },
+  {
+    "id": "R17",
+    "kind": "reworded",
+    "question": "My little daughter has a fever. Can I look after her without losing pay?",
+    "evidence": [
+      {
+        "document": "employee-handbook",
+        "quote": "a parent may stay at home for up to ten days a year on full pay"
+      }
+    ],
+    "expects": [
+      "ten"
+    ]
+  },
+  {
+    "id": "R18",
+    "kind": "reworded",
+    "question": "Could I spend a month working from my sister's flat in Spain?",
+    "evidence": [
+      {
+        "document": "employee-handbook",
+        "quote": "Working from another country is possible for at most 20 working days in a calendar year"
+      }
+    ],
+    "expects": [
+      "20"
+    ]
+  },
+  {
+    "id": "R19",
+    "kind": "reworded",
+    "question": "What happens to holiday I haven't taken by New Year?",
+    "evidence": [
+      {
+        "document": "employee-handbook",
+        "quote": "Up to six unused days may be carried into the next year"
+      }
+    ],
+    "expects": [
+      "six",
+      "31 March"
+    ]
+  },
+  {
+    "id": "R20",
+    "kind": "reworded",
+    "question": "How much do I get for driving my own vehicle to a client in 2026?",
+    "evidence": [
+      {
+        "document": "travel-policy-2026",
+        "quote": "Using your own car is repaid at 0.38 euros a kilometre"
+      }
+    ],
+    "expects": [
+      "0.38"
+    ]
+  },
+  {
+    "id": "R21",
+    "kind": "reworded",
+    "question": "Do I need to keep the bill from the restaurant when I travel for work in 2026?",
+    "evidence": [
+      {
+        "document": "travel-policy-2026",
+        "quote": "No receipts are needed for meals"
+      }
+    ],
+    "expects": [
+      "no|not"
+    ]
+  },
+  {
+    "id": "R22",
+    "kind": "reworded",
+    "question": "May I paste a client contract into a chatbot to have it summarised?",
+    "evidence": [
+      {
+        "document": "information-security-policy",
+        "quote": "Do not enter confidential information into online translators, file converters or AI assistants"
+      }
+    ],
+    "expects": [
+      "approved"
+    ]
+  },
+  {
+    "id": "R23",
+    "kind": "reworded",
+    "question": "Hackers may be inside one of our machines. Should I pull the plug?",
+    "evidence": [
+      {
+        "document": "incident-runbook",
+        "quote": "isolate it from the network but leave it switched on"
+      }
+    ],
+    "expects": [
+      "on"
+    ]
+  },
+  {
+    "id": "R24",
+    "kind": "reworded",
+    "question": "How do I stop a gauge being ruined in a thunderstorm?",
+    "evidence": [
+      {
+        "document": "tg400-installation",
+        "quote": "Connect the green and yellow wire to a ground rod with a resistance below 10 ohms"
+      }
+    ],
+    "expects": [
+      "ground"
+    ]
+  },
+  {
+    "id": "R25",
+    "kind": "reworded",
+    "question": "Seaweed and mussels have grown over the underwater sensor. How often should that be removed?",
+    "evidence": [
+      {
+        "document": "tg250-datasheet",
+        "quote": "A diver or a retrieval line is needed to clean it once a year"
+      }
+    ],
+    "expects": [
+      "once"
+    ]
+  },
+  {
+    "id": "R26",
+    "kind": "reworded",
+    "question": "Our alert keeps firing again and again because of the swell. What setting helps?",
+    "evidence": [
+      {
+        "document": "harbourlink-api",
+        "quote": "Set hysteresis to at least 0.05 metres"
+      }
+    ],
+    "expects": [
+      "hysteresis"
+    ]
+  },
+  {
+    "id": "R27",
+    "kind": "reworded",
+    "question": "How much money does a client get back when the online service was down too much?",
+    "evidence": [
+      {
+        "document": "support-handbook",
+        "quote": "Premium customers receive a credit of 10 percent of the monthly fee"
+      }
+    ],
+    "expects": [
+      "10",
+      "30"
+    ]
+  },
+  {
+    "id": "R28",
+    "kind": "reworded",
+    "question": "Where do we gather when the alarm bell rings in the lab?",
+    "evidence": [
+      {
+        "document": "laboratory-safety",
+        "quote": "The meeting point is the car park behind the warehouse"
+      }
+    ],
+    "expects": [
+      "car park"
+    ]
+  },
+  {
+    "id": "R29",
+    "kind": "reworded",
+    "question": "Why did customers lose access to the online platform in August?",
+    "evidence": [
+      {
+        "document": "board-report-q3-2026",
+        "quote": "The cause was an expired certificate"
+      }
+    ],
+    "expects": [
+      "certificate"
+    ]
+  },
+  {
+    "id": "R30",
+    "kind": "reworded",
+    "question": "Is it all right to put new software live just before the weekend?",
+    "evidence": [
+      {
+        "document": "release-process",
+        "quote": "HarbourLink is released every weekday at 11:00, except on Fridays"
+      }
+    ],
+    "expects": [
+      "Friday"
+    ]
+  },
+  {
+    "id": "R31",
+    "kind": "reworded",
+    "question": "What does it cost to have an old gauge looked at when the guarantee has run out?",
+    "evidence": [
+      {
+        "document": "warranty-returns",
+        "quote": "An estimate costs 95 euros"
+      }
+    ],
+    "expects": [
+      "95"
+    ]
+  },
+  {
+    "id": "R32",
+    "kind": "reworded",
+    "question": "My cousin owns a company that wants to sell us steel. What do I have to do?",
+    "evidence": [
+      {
+        "document": "procurement-policy",
+        "quote": "Tell the finance lead if you, a relative or a close friend has an interest in a supplier"
+      }
+    ],
+    "expects": [
+      "finance lead"
+    ]
+  },
+  {
+    "id": "R33",
+    "kind": "multi",
+    "question": "How did the daily rules for meals change between the 2024 and 2026 travel policies?",
+    "evidence": [
+      {
+        "document": "travel-policy-2024",
+        "quote": "Meals on a business trip are repaid at actual cost up to 45 euros a day"
+      },
+      {
+        "document": "travel-policy-2026",
+        "quote": "Travellers receive a fixed allowance of 52 euros for each full day"
+      }
+    ],
+    "expects": [
+      "45",
+      "52"
+    ]
+  },
+  {
+    "id": "R34",
+    "kind": "multi",
+    "question": "Is lightning damage covered by the warranty?",
+    "evidence": [
+      {
+        "document": "tg400-installation",
+        "quote": "Damage by lightning is not covered by the warranty if this connection is missing"
+      },
+      {
+        "document": "warranty-returns",
+        "quote": "damage by lightning where the ground connection was missing"
+      }
+    ],
+    "expects": [
+      "not",
+      "ground"
+    ]
+  },
+  {
+    "id": "R35",
+    "kind": "multi",
+    "question": "How many quotes and whose approval do I need for a purchase of 20,000 euros?",
+    "evidence": [
+      {
+        "document": "procurement-policy",
+        "quote": "From 2,000 to 25,000 euros, three written quotes are needed"
+      },
+      {
+        "document": "procurement-policy",
+        "quote": "10,000 to 50,000 euros finance lead"
+      }
+    ],
+    "expects": [
+      "three",
+      "finance lead"
+    ]
+  },
+  {
+    "id": "R36",
+    "kind": "multi",
+    "question": "How much power do the two gauge models use?",
+    "evidence": [
+      {
+        "document": "tg400-installation",
+        "quote": "uses 1.4 watts while measuring"
+      },
+      {
+        "document": "tg250-datasheet",
+        "quote": "Power used: 0.3 watts while measuring"
+      }
+    ],
+    "expects": [
+      "1.4",
+      "0.3"
+    ]
+  },
+  {
+    "id": "R37",
+    "kind": "unanswerable-near",
+    "question": "How many days of leave do interns get?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R38",
+    "kind": "unanswerable-near",
+    "question": "What is the limit for a hotel in the 2022 travel policy?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R39",
+    "kind": "unanswerable-near",
+    "question": "What does fault code E-999 mean?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R40",
+    "kind": "unanswerable-near",
+    "question": "What is the maximum wind speed the TG-400 can withstand?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R41",
+    "kind": "unanswerable-near",
+    "question": "How much does a HarbourLink subscription cost per month?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R42",
+    "kind": "unanswerable-near",
+    "question": "What is the phone number of the emergency line for Premium customers?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R43",
+    "kind": "unanswerable-near",
+    "question": "Which company supplies the radar chip?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R44",
+    "kind": "unanswerable-near",
+    "question": "What was the operating profit in the second quarter of 2026?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R45",
+    "kind": "unanswerable-near",
+    "question": "Does the TG-250 support Bluetooth?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R46",
+    "kind": "unanswerable-far",
+    "question": "What is the boiling point of mercury?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R47",
+    "kind": "unanswerable-far",
+    "question": "Who painted the Mona Lisa?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R48",
+    "kind": "unanswerable-far",
+    "question": "What is the best way to train for a marathon?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R49",
+    "kind": "unanswerable-far",
+    "question": "How does photosynthesis work?",
+    "evidence": [],
+    "expects": []
+  },
+  {
+    "id": "R50",
+    "kind": "unanswerable-far",
+    "question": "Which films won an Oscar last year?",
+    "evidence": [],
+    "expects": []
+  }
+]

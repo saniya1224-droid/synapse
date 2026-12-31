@@ -1,0 +1,45 @@
+title: TG-400 Installation Manual
+author: Product Documentation
+date: 2025-09-15
+format: pdf
+
+# About the TG-400
+The TG-400 is a radar tide gauge. It is mounted above the water and measures the distance to the surface with short radar pulses at 26 GHz. Nothing touches the water, so weed, mud and ice do not affect the sensor.
+
+# Choosing a place
+
+## Height
+Mount the sensor between 1.5 and 18 metres above the lowest water level. Keep at least 0.8 metres between the sensor and the highest expected water level, including waves. Closer than that, the echo cannot be separated from the pulse.
+
+## Free space
+The radar beam opens at an angle of 10 degrees. At a distance of 10 metres it covers a circle 1.75 metres wide. Ladders, pipes and moored boats inside this circle cause false readings. Do not mount the sensor inside a steel pipe.
+
+# Mounting
+
+## Bracket
+Fix the bracket with four M10 stainless steel bolts. Tighten them to 45 newton metres. The arm must stick out at least 1 metre from the wall.
+
+## Levelling
+The sensor has to point straight down. Use the spirit level on top of the housing. A tilt of more than 2 degrees reduces the strength of the echo and adds an error that grows with the distance.
+
+# Electrical connection
+
+## Power
+The TG-400 runs on 12 to 28 volts direct current and uses 1.4 watts while measuring. Connect the brown wire to plus and the blue wire to minus. Protect the supply with a 2 ampere fuse.
+
+## Solar supply
+With a 20 watt solar panel and a 24 ampere-hour battery the gauge works for nine days without sun. Choose a larger panel north of 60 degrees latitude.
+
+## Lightning protection
+Connect the green and yellow wire to a ground rod with a resistance below 10 ohms. Damage by lightning is not covered by the warranty if this connection is missing.
+
+## Signal cable
+Use shielded cable. The RS-485 connection works up to 1,200 metres. Fit a resistor of 120 ohms at both ends of a cable longer than 100 metres.
+
+# First start
+After power is connected, the lamp on the housing blinks blue for about 40 seconds. A steady green lamp means that the gauge has found the water surface. Red means an error; the code is shown in the service app.
+
+Connect to the gauge by Bluetooth with the service app. The first PIN is printed on the label inside the lid. The app asks you to choose a new PIN of six digits before it shows any settings.
+
+# Setting the reference level
+Measure the height of the sensor above the local chart datum with a survey instrument. Enter it in the service app as the sensor height. The gauge subtracts the measured distance from this height. An error made here shifts every reading by the same amount, so measure twice.

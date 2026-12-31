@@ -1,0 +1,32 @@
+title: Software Release Process
+author: Software Team
+date: 2026-07-01
+format: txt
+
+# Software Release Process
+
+This page describes how HarbourLink and the gauge firmware are released.
+
+## Branches and reviews
+
+Work happens on short branches that live for less than three days. Every change is read by one other developer. Changes to authentication, billing or alarms are read by two.
+
+A change is merged only when all automatic tests pass. The tests take about nine minutes. A test that fails now and then is repaired or removed within a week, because people stop trusting a test suite that cries wolf.
+
+## Releasing HarbourLink
+
+HarbourLink is released every weekday at 11:00, except on Fridays and on the day before a public holiday. A release goes to 5 percent of customers first. If the error rate stays normal for 30 minutes, it goes to everyone.
+
+Changes to the database are released separately and before the code that needs them. They must work with the old and the new version of the code.
+
+New functions are hidden behind a switch. The switch is removed within two months of the function being available to everyone.
+
+## Releasing firmware
+
+Firmware is released four times a year. Every version runs for 21 days on twelve gauges in our own test harbour before it is offered to customers. The head of product signs the release.
+
+Customers are never forced to update. Security corrections are announced by e-mail to the technical contact, and the affected versions are listed on the website.
+
+## Emergency releases
+
+An emergency release may skip the five percent stage but not the review and not the tests. The person on call and the team lead decide together. The reason is written in the release notes.

@@ -1,0 +1,34 @@
+title: Calibration Laboratory Safety Rules
+author: Health and Safety
+date: 2025-08-11
+format: txt
+
+CALIBRATION LABORATORY SAFETY RULES
+
+WHO MAY WORK HERE
+
+Only people who have passed the laboratory course may work alone in the calibration laboratory. The course takes half a day and is repeated every two years. Visitors stay with a trained person at all times.
+
+LASER REFERENCE
+
+The laser reference is a class 3R laser. Never look into the beam, and never point it at a door or window. Wear the green safety glasses while the covers are open. Switch on the warning lamp outside the door before opening the covers.
+
+WATER TANK
+
+The calibration tank is 6 metres deep. Nobody works at the open tank alone. Wear a life jacket when the grating is removed. The crane above the tank lifts at most 300 kilograms, and only trained operators use it.
+
+CHEMICALS
+
+Isopropanol for cleaning is kept in the yellow cabinet. Take no more than half a litre to the bench. Rags with isopropanol go into the metal bin with a lid, which is emptied every evening because of the risk of fire.
+
+Used drying cartridges contain cobalt chloride, which is poisonous. Collect them in the marked box. Do not put them in the normal waste.
+
+ACCIDENTS
+
+Call 112 first in an emergency and then the reception on extension 1000. The first aid box and the eye wash are next to the door. The defibrillator is in the corridor by the lift.
+
+Report every accident on the same day, even when nobody was hurt. Near misses are discussed at the monthly safety meeting.
+
+FIRE
+
+Leave by the nearest marked exit and do not use the lift. The meeting point is the car park behind the warehouse. The carbon dioxide extinguisher is for electrical fires; leave the room at once after using it, because the gas displaces the air.

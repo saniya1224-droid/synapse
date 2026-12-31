@@ -1,0 +1,32 @@
+title: Customer Support Handbook
+author: Customer Support
+date: 2026-02-20
+format: pdf
+
+# Contact and hours
+Customer support answers by phone and e-mail from 08:00 to 17:00 on working days. Customers with a Premium contract can also call the emergency number at night and at weekends.
+
+# Service levels
+
+## Standard
+Standard customers receive a first answer within one working day. Faults that stop measurement are handled first. There is no promised time for a solution.
+
+## Premium
+Premium customers receive a first answer within two hours, at any time of day. A replacement gauge is sent within 24 hours if a fault cannot be solved by phone. Premium costs 14 percent of the purchase price per year.
+
+## Credits
+If HarbourLink is available for less than 99.5 percent of a month, Premium customers receive a credit of 10 percent of the monthly fee. Below 98 percent, the credit is 30 percent. Planned maintenance that was announced five days ahead does not count. The customer has to ask for the credit within 60 days.
+
+# Handling a request
+Every request gets a ticket, including requests by phone. Write the serial number of the gauge in the ticket before anything else. The serial number is on the label inside the lid.
+
+Ask for the fault code first if the lamp is red. Most calls about code E-204 are solved by cleaning the radar window.
+
+# Passing a request on
+Pass a ticket to the second level if it is not solved after 45 minutes of work, or at once if a gauge is used for flood warnings. Pass it to the product team if the same fault appears at three customers within a month.
+
+# Complaints
+Answer a complaint within two working days, and always by phone first. A support agent may offer up to 250 euros as goodwill without asking. Larger amounts are decided by the head of support.
+
+# Remote access
+Never ask a customer for a PIN or a password. With the customer's agreement, an agent can open a support session that ends by itself after 60 minutes. Every session is recorded, and the recording is deleted after 30 days.

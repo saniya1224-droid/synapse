@@ -1,0 +1,35 @@
+title: Board Report, Third Quarter 2026
+author: Managing Director
+date: 2026-10-19
+format: pdf
+
+# Summary
+Revenue in the third quarter was 6.8 million euros, 9 percent more than in the same quarter of 2025. The operating profit was 0.7 million euros. The growth came from HarbourLink subscriptions, while sales of gauges stayed flat.
+
+# Sales
+
+## Gauges
+We sold 412 gauges, of which 287 were TG-400 and 125 were TG-250. The average price fell by 3 percent because of two large orders with a discount.
+
+## HarbourLink
+HarbourLink had 1,940 paying stations at the end of September, 310 more than a year earlier. Subscriptions now bring in 31 percent of revenue. Eleven customers cancelled, mostly because their gauges were taken out of service.
+
+## Regions
+The Baltic region remains the largest, with 44 percent of sales. The office in Lisbon, opened in May, won its first public contract, worth 380,000 euros over four years.
+
+# Operations
+
+## Supply
+The radar chip used in the TG-400 had a delivery time of 26 weeks, down from 41 in spring. We hold stock for five months. A second supplier has been tested and will be approved in January.
+
+## Quality
+The share of gauges returned under warranty was 1.6 percent, compared with 2.3 percent a year earlier. Most returns were caused by water in the cable connector. A new connector has been fitted since August.
+
+## Service outage
+HarbourLink was unavailable for 3 hours and 10 minutes on 14 August. The cause was an expired certificate. Certificates are now renewed automatically, and an alert is sent 30 days before one expires.
+
+# People
+We had 163 employees at the end of the quarter, eight more than in June. Staff turnover over twelve months was 7 percent. Two positions in embedded software have been open for more than four months.
+
+# Outlook
+We expect revenue of 26 to 27 million euros for the full year. The largest risk is a delay of the TG-500, which is now planned for April 2027 instead of January. The board is asked to approve 450,000 euros for a second calibration tank.
