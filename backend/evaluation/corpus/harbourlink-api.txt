@@ -1,0 +1,41 @@
+# HarbourLink API Guide
+
+HarbourLink collects readings from tide gauges and makes them available to other programs. This guide describes version 2 of the interface.
+
+## Authentication
+
+Every request carries an API key in the header X-Harbour-Key. Create keys in the web interface under Account. A key belongs to one organisation and has either read or write permission.
+
+Keys expire after 180 days. An expired key returns status 401 with the error name key_expired. Two keys can be active at the same time, so that you can change over without an interruption.
+
+## Reading data
+
+GET /v2/stations returns the stations that the key may see.
+
+GET /v2/stations/{id}/levels returns water levels. The parameters from and to are times in UTC. One response holds at most 5,000 values. If there are more, the field next contains the address of the following page.
+
+Levels are given in metres above the local chart datum. The field quality is "good", "estimated" or "missing". Estimated values fill gaps of up to 30 minutes by drawing a straight line between the neighbours.
+
+## Rate limits
+
+Each key may send 120 requests a minute. Above that the server answers with status 429 and the header Retry-After, which gives the number of seconds to wait. Exports of long periods do not count against the limit if they use the bulk endpoint.
+
+## Bulk export
+
+POST /v2/exports starts an export and returns its number. The export is written as CSV and can be fetched for 48 hours. A single export covers at most five years of one station.
+
+## Alarms
+
+An alarm sends a message when a level passes a threshold. POST /v2/alarms creates one. Set hysteresis to at least 0.05 metres. Without it, waves near the threshold cause a new message every few seconds.
+
+Messages are sent by webhook or e-mail. A webhook that fails is repeated five times over 30 minutes. After that the alarm is marked as undelivered, and the account owner receives an e-mail.
+
+Every webhook is signed. The header X-Harbour-Signature holds an HMAC-SHA256 of the body, made with the secret shown when the alarm was created. Check the signature before trusting the message.
+
+## Changes from version 1
+
+Version 1 will be switched off on 31 March 2027. It returned local times; version 2 always uses UTC. The field height was renamed to level.
+
+## Data storage
+
+Readings are kept for ten years at full resolution. All data is stored in two data centres in the same country as the customer's contract.

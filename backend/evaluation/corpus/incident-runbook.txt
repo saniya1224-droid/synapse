@@ -1,0 +1,42 @@
+INCIDENT RESPONSE RUNBOOK
+
+This runbook is for the engineer on call. It covers outages and security incidents in HarbourLink and in internal systems.
+
+SEVERITY LEVELS
+
+Severity 1: HarbourLink is down for all customers, or customer data has been exposed. Start work within 15 minutes, day or night.
+
+Severity 2: one function is unavailable, or a single large customer cannot work. Start work within one hour, day or night.
+
+Severity 3: a fault with a workaround. Start on the next working day.
+
+FIRST TEN MINUTES
+
+1. Confirm the alert in the monitoring dashboard. Do not restart anything yet.
+2. Open an incident channel and name it after the ticket number.
+3. Appoint an incident lead. The lead coordinates and does not debug.
+4. Post the first message on the status page. For severity 1 this happens within 20 minutes of the alert.
+
+DURING THE INCIDENT
+
+The lead posts an update every 30 minutes for severity 1 and every two hours for severity 2, even when there is nothing new to say.
+
+Write down every command that changes a production system, with the time. If a change does not help, undo it before trying the next one.
+
+Rolling back the last release is preferred over fixing forward. A rollback takes about six minutes and needs no approval during a severity 1 incident.
+
+SECURITY INCIDENTS
+
+If an account or a server may have been taken over, isolate it from the network but leave it switched on. Memory is lost when a machine is turned off, and it is often the only evidence.
+
+Call the security officer at once. Only the security officer decides whether customers or the data protection authority are told. The authority has to be told within 72 hours if personal data was exposed.
+
+AFTER THE INCIDENT
+
+Hold a review within five working days. The review describes what happened and what will change. It does not name a person as the cause.
+
+Actions from the review are entered as tickets with an owner and a date. The operations manager checks open actions on the first Monday of each month.
+
+ON-CALL ROTA
+
+The rota changes every Tuesday at 10:00. The engineer on call receives 220 euros a week and 45 euros for each call outside working hours. After a call between 23:00 and 06:00, work starts eleven hours after the call ended.
