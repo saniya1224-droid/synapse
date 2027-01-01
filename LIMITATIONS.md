@@ -60,4 +60,5 @@
   network as it is.
 - One process. Two API processes on the same data folder would each keep their own index.
 - The tables are created on the first start. There are no migrations: a later version with other tables would need them.
-- Developed and checked on Windows 11 with Chrome. Linux, macOS, other browsers, real phones and screen readers have not been tried.
+- Developed and used on Windows 11 with Chrome. On Linux and macOS only the automatic tests have run, nobody has used it there. Other browsers, real phones and
+  screen readers have not been tried.
