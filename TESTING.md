@@ -25,6 +25,20 @@ From `frontend/`:
 Last run on 2026-12-30: Windows 11, Python 3.12, Node 24.14, Chrome. All of them except the walkthrough with a language model were run in a clean copy that
 had been set up with the commands in the README, including the download of the model. The walkthrough was also run there against the production build.
 
+## Automatic runs
+
+GitHub runs [these checks](.github/workflows/tests.yml) on every pull request and after every change to `main`:
+
+| Job | Where | What it runs |
+|---|---|---|
+| Backend | Linux, Windows, macOS | lint, format, types, and every test that does not need the model |
+| Search with the real model | Linux | downloads the model, checks its SHA-256, runs `pytest -m model` |
+| Frontend | Linux | lint, tests, type check, production build |
+
+The first run, on 2027-01-01, passed on all three systems: 227 backend tests on each, 6 with the real model and 25 for the frontend on Linux.
+
+The walkthrough is not part of it. It needs both servers and Chrome, so it is run by hand.
+
 ## What is checked against what
 
 A test that repeats the formula of the code proves nothing, so each part is compared with something independent.
@@ -77,7 +91,7 @@ controls (3.0).
 
 ## Not tested
 
-- Linux and macOS, and browsers other than Chrome
+- The interface in a browser on Linux and macOS, and browsers other than Chrome. Only the automatic runs cover those systems
 - Screen readers, real phones and touch
 - A hosted language model. The client was tested with a stand-in that asks for a key, and only Ollama was used for real
 - Large libraries. The samples have 123 passages; nothing was measured with thousands

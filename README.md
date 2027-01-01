@@ -1,5 +1,7 @@
 # SYNAPSE
 
+[![Tests](https://github.com/saniya1224-droid/synapse/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/saniya1224-droid/synapse/actions/workflows/tests.yml)
+
 A reading room for company documents. Add PDF and text files, search them, and ask questions. Every sentence of an answer
 points to the words it relies on, and one click opens the page there.
 
